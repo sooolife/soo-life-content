@@ -14,7 +14,7 @@ cards.json 형식:
       "outro": "저장해두고 내일 아침에 하나만 해봐요"
     }
 
-결과: out_dir/01.png, 02.png ... (1080x1350, 인스타 세로 비율)
+결과: out_dir/01.jpg, 02.jpg ... (JPEG, RGB, quality 92) (1080x1350, 인스타 세로 비율)
 """
 
 import json
@@ -156,8 +156,8 @@ def main(spec_path: str) -> None:
         pages.append(outro(spec["outro"], total, total))
 
     for i, img in enumerate(pages, 1):
-        path = out / f"{i:02d}.png"
-        img.save(path, "PNG", optimize=True)
+        path = out / f"{i:02d}.jpg"
+        img.convert("RGB").save(path, "JPEG", quality=92)
         print(path.relative_to(ROOT).as_posix())
 
 

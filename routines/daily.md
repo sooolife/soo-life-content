@@ -118,8 +118,8 @@
 - `posts/D/cards.json` 작성 (`scripts/make_cards.py` 상단 docstring 형식):
   - `out_dir`: `cards/D`
   - 표지 제목 2줄 이내, 슬라이드는 내용에 필요한 만큼(2~8장, 제목 15자·본문 60자 이내), outro 는 필요할 때만
-- `/tmp/venv/bin/python scripts/make_cards.py posts/D/cards.json` 실행 → PNG 생성 확인.
-- 생성한 PNG 하나를 열어 글자가 깨지지(□) 않았는지 확인. 깨졌으면 폰트 설치 후 재생성.
+- `/tmp/venv/bin/python scripts/make_cards.py posts/D/cards.json` 실행 → JPEG 생성 확인.
+- 생성한 JPEG 하나를 열어 글자가 깨지지(□) 않았는지 확인. 깨졌으면 폰트 설치 후 재생성.
 - `posts/D/instagram.md`: 캡션(첫 줄은 본문의 구체적 사실·상황에서 시작, 본문 5~8줄) + 해시태그 8~12개. 저장·공유 유도 문구는 목적상 필요할 때만.
 
 ## 4. 스레드 2개 → `posts/D/threads.md`
@@ -140,11 +140,12 @@
   `topics.md`·`log.md` 변경이 `main` 에 없으면 같은 주제가 반복됩니다.
   `main` 푸시가 거부되면 `claude/daily-D` 브랜치에 푸시하고, `ERROR.md` 에 "main 푸시 거부 → 루틴 설정에서 브랜치 제한 해제 필요"를 적습니다.
 - 실제로 푸시한 브랜치 이름을 `B` 로 둡니다. 이미지 공개 URL:
-  `https://raw.githubusercontent.com/<owner>/<repo>/B/cards/D/01.png` …
+  `https://raw.githubusercontent.com/<owner>/<repo>/B/cards/D/01.jpg` …
 - `curl -sI <URL>` 로 첫 이미지가 HTTP 200 인지 확인. 200이 아니면 예약하지 말고 6단계 오류 보고로 이동.
 
 ## 6. Metricool 예약
 - `config.review_mode` 가 true 면 모든 게시물을 `draft: true` 로, false 면 `autoPublish: true` 로 예약.
+- **인스타 이미지는 JPEG 만 사용** (PNG 는 인스타 API 가 거부함).
 - 인스타그램(D 09:00, Asia/Seoul): providers `instagram`, media 에 위 URL들을 순서대로,
   `instagramData: {"type":"POST","isAiGenerated":true}`, text = instagram.md 캡션.
 - 스레드(D 09:00, D 15:00): providers `threads`, text = threads.md 의 각 글, `threadsData: {}`.
