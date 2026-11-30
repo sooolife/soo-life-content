@@ -1,0 +1,31 @@
+{
+  "metricool": {
+    "brand_id": "8239620",
+    "brand_label": "soo_life_",
+    "timezone": "Asia/Seoul"
+  },
+  "schedule": {
+    "days": ["MON", "TUE", "WED", "THU", "FRI"],
+    "instagram": ["09:00"],
+    "threads": ["09:00", "15:00"]
+  },
+  "review_mode": false,
+  "brand_voice": {
+    "topic": "일상·라이프스타일",
+    "persona": "30대 직장인의 소소하고 따뜻한 일상 기록. 과장 없이 솔직하게.",
+    "tone": "친근한 반말 아닌 부드러운 존댓말(~해요체). 이모지는 문단당 0~1개.",
+    "avoid": [
+      "확인되지 않은 사실, 가게 이름·가격 등 지어낸 구체 정보",
+      "의학·재테크 조언",
+      "과도한 해시태그(인스타 최대 12개)",
+      "'AI가 썼다'는 티 나는 상투적 표현(예: '~에 대해 알아보겠습니다', '결론적으로')"
+    ]
+  },
+  "card_style": {
+    "size": [1080, 1350],
+    "background": "#F6F1EA",
+    "accent": "#C8775B",
+    "text": "#2E2A27",
+    "handle": "@soo_life_"
+  }
+}
