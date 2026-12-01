@@ -1,0 +1,31 @@
+{
+  "out_dir": "cards/_preview_photo",
+  "cover": {
+    "kicker": "원룸 배치 팁",
+    "title": "침대 자리와\n생활 자리 나누기",
+    "sub": "큰 가구 없이 선 하나로",
+    "image": "assets/photos/window-plant-books.jpg"
+  },
+  "slides": [
+    {
+      "title": "1. 머리 둘 벽 정하기",
+      "body": "문과 창문 위치를 보고 침대 머리를 둘 벽부터 정해요."
+    },
+    {
+      "title": "2. 경계선 하나 긋기",
+      "body": "러그나 낮은 선반으로 침대 자리와 생활 자리 사이에 선을 그어요.",
+      "tip": "러그는 침대 폭보다 살짝 넓은 걸 고르면 경계가 또렷해요"
+    },
+    {
+      "title": "3. 책상은 시선 밖으로",
+      "body": "누웠을 때 책상이 덜 보이는 쪽에 두면 구역이 나뉘어 보여요."
+    },
+    {
+      "title": "4. 침대 위는 침구만",
+      "body": "침대 위 짐을 의자나 선반으로 옮기면 잠자리 구역이 분명해져요.",
+      "image": "assets/photos/white-bedding-pillows.jpg"
+    }
+  ],
+  "outro": "줄자로 먼저 재 보고 시작해요",
+  "recap_title": "한눈에 정리"
+}
