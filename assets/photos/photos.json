@@ -1,0 +1,41 @@
+{
+  "_설명": "인스타 카드뉴스용 사진 라이브러리. 출처 표시 없이 상업적으로 쓸 수 있는 사진(CC0·퍼블릭 도메인)과 수라이프 소유 사진만 넣는다. 사람 얼굴·로고·워터마크 사진 금지. 루틴은 tags 로 주제에 맞는 사진을 고르고, 직접 열어 맞는지 확인한 뒤 쓴다. 같은 사진은 7일 안에 다시 쓰지 않는다(used 기록).",
+  "photos": [
+    {
+      "file": "assets/photos/white-bedding-pillows.jpg",
+      "scene": "흐트러진 흰 침구와 베개, 흑백에 가까운 톤",
+      "tags": ["침구", "이불", "베개", "침대", "세탁", "수면", "bedding", "pillow"],
+      "license": "CC0", "creator": "Jay Mantri", "source": "https://stocksnap.io/photo/pillows-sheets-M0YZ9Q79DZ",
+      "owner_photo": false, "note": "해상도가 낮은 편(38KB) — 표지 전체보다 본문 사진 칸에 적합"
+    },
+    {
+      "file": "assets/photos/fluffy-blanket-coffee-book.jpg",
+      "scene": "분홍빛 털 담요 위의 커피잔과 펼친 책",
+      "tags": ["담요", "겨울", "포근함", "주말", "휴식", "blanket", "cozy"],
+      "license": "CC0", "creator": "Beauty and Fashion", "source": "https://stocksnap.io/photo/coffee-cozy-SC7APHV0JX",
+      "owner_photo": false
+    },
+    {
+      "file": "assets/photos/dog-under-blanket.jpg",
+      "scene": "담요를 덮고 침대에 엎드린 개",
+      "tags": ["반려동물", "담요", "이불", "겨울", "침대", "pet", "blanket"],
+      "license": "CC0", "creator": "brodiex1926", "source": "https://wordpress.org/photos/photo/7606af7ad7/",
+      "owner_photo": false, "note": "세로 사진"
+    },
+    {
+      "file": "assets/photos/window-plant-books.jpg",
+      "scene": "창가 책상 위 화분과 쌓인 책, 밝은 자연광",
+      "tags": ["창가", "화분", "식물", "책상", "환기", "자연광", "정리", "window", "plant"],
+      "license": "CC0", "creator": "Candace McDaniel", "source": "https://stocksnap.io/photo/book-interior-KLXLJSBKJI",
+      "owner_photo": false
+    },
+    {
+      "file": "assets/photos/window-green-plant.jpg",
+      "scene": "창가의 초록 풀 화분 클로즈업, 흐린 배경",
+      "tags": ["창가", "식물", "환기", "공기", "습도", "봄", "window", "plant"],
+      "license": "CC0", "creator": "Kristin Hardwick", "source": "https://stocksnap.io/photo/green-window-HYEGYZNLA6",
+      "owner_photo": false
+    }
+  ],
+  "used": []
+}
