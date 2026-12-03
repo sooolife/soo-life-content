@@ -1,4 +1,4 @@
-# 인스타그램 캡션 (실제 사진 1장: assets/photos/white-bedding-pillows.jpg)
+# 인스타그램 캡션 (실제 사진 1장: assets/photos/fluffy-blanket-coffee-book.jpg)
 
 극세사, 구스, 면까지 겨울 이불 소재가 제각각이면 빨래 표시도 제각각이라 은근 헷갈리죠.
 한 번에 같이 돌리지 말고 이불마다 라벨부터 봐요. 구스처럼 부피 큰 이불은 세탁기 용량도 같이 보고요.
