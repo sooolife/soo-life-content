@@ -95,57 +95,149 @@
     {
       "file": "assets/photos/soolife-cream-duvet-taupe-pillow.jpg",
       "scene": "크림색 이불과 토프(회갈색) 베개, 흰 커튼 옆 침대에 햇빛 한 줄",
-      "tags": ["수라이프", "제품", "침구", "이불", "이불커버", "베개", "침대", "겨울", "세탁", "bedding"],
-      "license": "수라이프 소유", "creator": "수라이프", "source": "https://www.instagram.com/p/CH9Ba1Qlviu/",
+      "tags": [
+        "수라이프",
+        "제품",
+        "침구",
+        "이불",
+        "이불커버",
+        "베개",
+        "침대",
+        "겨울",
+        "세탁",
+        "bedding"
+      ],
+      "license": "수라이프 소유",
+      "creator": "수라이프",
+      "source": "https://www.instagram.com/p/CH9Ba1Qlviu/",
       "owner_photo": true
     },
     {
       "file": "assets/photos/soolife-bedding-closeup-window.jpg",
       "scene": "창가 빛을 받은 연회색 침구 주름 클로즈업, 어두운 톤",
-      "tags": ["수라이프", "제품", "침구", "이불", "원단", "질감", "침대", "bedding"],
-      "license": "수라이프 소유", "creator": "수라이프", "source": "https://www.instagram.com/p/CHFcFrbl-kl/",
-      "owner_photo": true, "note": "세로 4:5"
+      "tags": [
+        "수라이프",
+        "제품",
+        "침구",
+        "이불",
+        "원단",
+        "질감",
+        "침대",
+        "bedding"
+      ],
+      "license": "수라이프 소유",
+      "creator": "수라이프",
+      "source": "https://www.instagram.com/p/CHFcFrbl-kl/",
+      "owner_photo": true,
+      "note": "세로 4:5"
     },
     {
       "file": "assets/photos/soolife-taupe-duvet-cream-pillows.jpg",
       "scene": "토프색 이불과 크림색 시트·베개, 협탁 조명이 있는 밝은 침실",
-      "tags": ["수라이프", "제품", "침구", "이불커버", "베개", "침실", "사이즈", "bedding"],
-      "license": "수라이프 소유", "creator": "수라이프", "source": "https://www.instagram.com/p/CJcxGRhlywW/",
-      "owner_photo": true, "note": "가로 사진(약 3:2)"
+      "tags": [
+        "수라이프",
+        "제품",
+        "침구",
+        "이불커버",
+        "베개",
+        "침실",
+        "사이즈",
+        "bedding"
+      ],
+      "license": "수라이프 소유",
+      "creator": "수라이프",
+      "source": "https://www.instagram.com/p/CJcxGRhlywW/",
+      "owner_photo": true,
+      "note": "가로 사진(약 3:2)"
     },
     {
       "file": "assets/photos/soolife-ivory-duvet-beige-pillow.jpg",
       "scene": "아이보리 이불과 베이지 베개, 창가 화분이 있는 밝은 침실",
-      "tags": ["수라이프", "제품", "침구", "이불", "베개", "침실", "아침", "bedding"],
-      "license": "수라이프 소유", "creator": "수라이프", "source": "https://www.instagram.com/p/CJoFhK1lpTb/",
+      "tags": [
+        "수라이프",
+        "제품",
+        "침구",
+        "이불",
+        "베개",
+        "침실",
+        "아침",
+        "bedding"
+      ],
+      "license": "수라이프 소유",
+      "creator": "수라이프",
+      "source": "https://www.instagram.com/p/CJoFhK1lpTb/",
       "owner_photo": true
     },
     {
       "file": "assets/photos/soolife-ivory-bedding-set.jpg",
       "scene": "아이보리 이불·베개 세트가 깔린 침대, 흰 베개 두 개",
-      "tags": ["수라이프", "제품", "침구", "이불커버", "베개커버", "침대패드", "침대", "bedding"],
-      "license": "수라이프 소유", "creator": "수라이프", "source": "https://www.instagram.com/p/CJuhbszlTFX/",
+      "tags": [
+        "수라이프",
+        "제품",
+        "침구",
+        "이불커버",
+        "베개커버",
+        "침대패드",
+        "침대",
+        "bedding"
+      ],
+      "license": "수라이프 소유",
+      "creator": "수라이프",
+      "source": "https://www.instagram.com/p/CJuhbszlTFX/",
       "owner_photo": true
     },
     {
       "file": "assets/photos/soolife-dustypink-bedding.jpg",
       "scene": "인디핑크(더스티 핑크) 이불과 베개, 라탄 협탁",
-      "tags": ["수라이프", "제품", "침구", "이불커버", "색상", "침실", "bedding"],
-      "license": "수라이프 소유", "creator": "수라이프", "source": "https://www.instagram.com/p/CKAab-blTcU/",
+      "tags": [
+        "수라이프",
+        "제품",
+        "침구",
+        "이불커버",
+        "색상",
+        "침실",
+        "bedding"
+      ],
+      "license": "수라이프 소유",
+      "creator": "수라이프",
+      "source": "https://www.instagram.com/p/CKAab-blTcU/",
       "owner_photo": true
     },
     {
       "file": "assets/photos/soolife-cream-taupe-twotone-duvet.jpg",
       "scene": "앞면 크림·뒷면 토프로 색이 다른 이불이 접혀 있는 침대",
-      "tags": ["수라이프", "제품", "침구", "이불커버", "앞뒤색상", "색상조합", "침대", "bedding"],
-      "license": "수라이프 소유", "creator": "수라이프", "source": "https://www.instagram.com/p/CKfYauUlTuA/",
-      "owner_photo": true, "note": "앞뒷면 색 조합을 보여 주기 좋음"
+      "tags": [
+        "수라이프",
+        "제품",
+        "침구",
+        "이불커버",
+        "앞뒤색상",
+        "색상조합",
+        "침대",
+        "bedding"
+      ],
+      "license": "수라이프 소유",
+      "creator": "수라이프",
+      "source": "https://www.instagram.com/p/CKfYauUlTuA/",
+      "owner_photo": true,
+      "note": "앞뒷면 색 조합을 보여 주기 좋음"
     },
     {
       "file": "assets/photos/soolife-ivory-duvet-closeup.jpg",
       "scene": "흐트러진 아이보리 이불과 흰 베개 가까이",
-      "tags": ["수라이프", "제품", "침구", "이불", "원단", "질감", "세탁", "bedding"],
-      "license": "수라이프 소유", "creator": "수라이프", "source": "https://www.instagram.com/p/CKVFhhiF_j1/",
+      "tags": [
+        "수라이프",
+        "제품",
+        "침구",
+        "이불",
+        "원단",
+        "질감",
+        "세탁",
+        "bedding"
+      ],
+      "license": "수라이프 소유",
+      "creator": "수라이프",
+      "source": "https://www.instagram.com/p/CKVFhhiF_j1/",
       "owner_photo": true
     }
   ],
@@ -162,6 +254,10 @@
     {
       "date": "2026-12-04",
       "file": "assets/photos/fluffy-blanket-coffee-book.jpg"
+    },
+    {
+      "date": "2026-12-08",
+      "file": "assets/photos/soolife-ivory-duvet-beige-pillow.jpg"
     }
   ]
 }
