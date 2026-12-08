@@ -238,7 +238,13 @@
       "license": "수라이프 소유",
       "creator": "수라이프",
       "source": "https://www.instagram.com/p/CKVFhhiF_j1/",
-      "owner_photo": true
+      "owner_photo": true,
+      "used": [
+        {
+          "date": "2026-12-09",
+          "file": "instagram"
+        }
+      ]
     }
   ],
   "_수라이프사진_규칙": "owner_photo:true 는 수라이프 인스타(2020~2021)에 올렸던 실제 제품 사진(사용자 허락 2026-12-07). 사진만 보고 원단(80수 등)·옵션을 단정하지 말고 brand-facts.md 사실만 쓴다. 꽃무늬 이불·수술 달린 담요·피크닉매트는 판매 종료라 쓰지 않는다.",
