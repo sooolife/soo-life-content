@@ -220,7 +220,13 @@
       "creator": "수라이프",
       "source": "https://www.instagram.com/p/CKfYauUlTuA/",
       "owner_photo": true,
-      "note": "앞뒷면 색 조합을 보여 주기 좋음"
+      "note": "앞뒷면 색 조합을 보여 주기 좋음",
+      "used": [
+        {
+          "date": "2026-12-10",
+          "file": "instagram"
+        }
+      ]
     },
     {
       "file": "assets/photos/soolife-ivory-duvet-closeup.jpg",
