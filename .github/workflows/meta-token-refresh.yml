@@ -13,13 +13,10 @@ jobs:
     steps:
       - name: 토큰 연장
         env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
           REPO: ${{ github.repository }}
         run: |
-          set -e
-          ig=$(curl -sf "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$IG_TOKEN" | jq -r .access_token)
+          # 인스타는 페이지 토큰이라 만료가 없어 연장하지 않음
           th=$(curl -sf "https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=$THREADS_TOKEN" | jq -r .access_token)
-          [ -n "$ig" ] && [ "$ig" != null ] && gh secret set IG_TOKEN --repo "$REPO" --body "$ig" && echo "인스타 토큰 연장 완료"
           [ -n "$th" ] && [ "$th" != null ] && gh secret set THREADS_TOKEN --repo "$REPO" --body "$th" && echo "스레드 토큰 연장 완료"

@@ -1,7 +1,7 @@
 {
   "channel": "instagram",
   "publish_at": "2026-12-16T09:00",
-  "status": "pending",
+  "status": "skipped",
   "text": "같은 침대도 색 조합만 바꾸면 느낌이 꽤 달라요.\n\n1. 앞면 크림, 뒷면 회갈색. 접어 두면 두 색이 같이 보이죠\n2. 연핑크랑 진한 핑크. 같은 계열이라 덜 튀고요\n3. 이불은 회갈색, 베개는 크림\n4. 아이보리 이불에 베이지 베개, 전부 밝은 톤\n\n저희 수라이프 이불커버는 앞면 뒷면 색을 16가지 중에서 따로 골라요.\n구매 후기 중에 앞뒤를 같은 색으로 했더니 안팎 구분이 어렵다는 말도 있었거든요;\n프로필 링크에서 보실 수 있어요.\n\n#이불커버 #침구스타일링 #침실인테리어 #수라이프",
   "images": [
     "assets/photos/soolife-cream-taupe-twotone-duvet.jpg",
@@ -9,5 +9,6 @@
     "assets/photos/soolife-taupe-duvet-cream-pillows.jpg",
     "assets/photos/soolife-ivory-bedding-set.jpg"
   ],
-  "source": "sns-manual/2026-12-16_인스타"
+  "source": "sns-manual/2026-12-16_인스타",
+  "note": "크롬으로 직접 게시(PC 예약 작업)"
 }

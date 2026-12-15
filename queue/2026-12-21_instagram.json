@@ -1,11 +1,12 @@
 {
   "channel": "instagram",
   "publish_at": "2026-12-21T09:00",
-  "status": "pending",
+  "status": "skipped",
   "text": "이불커버 혼자 씌우는 법\n\n1. 커버를 뒤집어서 안쪽이 밖으로 나오게\n2. 뒤집은 커버 속에 손 넣어서 위쪽 모서리 두 개 잡기\n3. 그 손 그대로 솜 위쪽 모서리 두 개를 같이 잡기\n4. 들어 올려서 흔들면서 커버를 아래로 쓸어내리기\n5. 끈 있는 커버면 모서리 끈부터 묶기\n\n솜이 자꾸 한쪽으로 몰리면 끈 묶였는지부터 보세요.\n\n#이불커버 #이불커버씌우기 #침구관리",
   "images": [
     "assets/photos/soolife-ivory-duvet-beige-pillow.jpg",
     "assets/photos/white-bedding-pillows.jpg"
   ],
-  "source": "sns-manual/2026-12-21_인스타"
+  "source": "sns-manual/2026-12-21_인스타",
+  "note": "PC 꺼짐, 건너뜀"
 }
