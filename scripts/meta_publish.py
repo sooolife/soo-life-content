@@ -98,6 +98,16 @@ def post_threads(item):
 def main():
     ready = {"instagram": bool(os.environ.get("IG_TOKEN")),
              "threads": bool(os.environ.get("THREADS_TOKEN"))}
+    if DRY_RUN:  # 시험 실행: 토큰이 살아 있는지만 확인 (아무것도 올리지 않음)
+        for name, api, key in (("인스타", IG_API, "IG_TOKEN"), ("스레드", TH_API, "THREADS_TOKEN")):
+            if not os.environ.get(key):
+                print(f"[연결 확인] {name}: 토큰 없음")
+                continue
+            try:
+                me = call("GET", f"{api}/me", {"fields": "username", "access_token": os.environ[key]})
+                print(f"[연결 확인] {name}: OK (@{me.get('username')})")
+            except Exception as e:
+                print(f"[연결 확인] {name}: 실패 {e}")
     now = datetime.now(KST)
     done = failed = 0
     for path in sorted(QUEUE.glob("*.json")):
