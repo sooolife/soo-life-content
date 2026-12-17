@@ -1,0 +1,9 @@
+{
+  "channel": "threads",
+  "publish_at": "2026-12-25T15:00",
+  "status": "scheduled",
+  "text": "케이크 먹고\n이불 속에서 영화 보면\n그게 크리스마스 완성임\n\n이불에 생크림만 안 묻히면 됨 ㅋㅋ",
+  "images": [],
+  "source": "manual/2026-12-17 (하루 2개·휴업 대비 스레드 자체 예약)",
+  "note": "2026-12-17 Threads 앱 자체 예약으로 걸어 둠(API 차단). 고치려면 Threads 임시 저장본 > 예약에서 직접 수정"
+}

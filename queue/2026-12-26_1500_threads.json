@@ -1,0 +1,9 @@
+{
+  "channel": "threads",
+  "publish_at": "2026-12-26T15:00",
+  "status": "scheduled",
+  "text": "강아지는 산책 가자고 쳐다보고\n사람은 이불 속에서 못 본 척하고\n\n결국 지는 건 사람",
+  "images": [],
+  "source": "manual/2026-12-17 (하루 2개·휴업 대비 스레드 자체 예약)",
+  "note": "2026-12-17 Threads 앱 자체 예약으로 걸어 둠(API 차단). 고치려면 Threads 임시 저장본 > 예약에서 직접 수정"
+}

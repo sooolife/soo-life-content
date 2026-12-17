@@ -1,0 +1,9 @@
+{
+  "channel": "threads",
+  "publish_at": "2026-12-18T09:00",
+  "status": "scheduled",
+  "text": "알람 끄고 5분만 더 하면\n눈 떴을 때 40분 지나 있음\n\n겨울 이불은 사람 잡아먹는 게 맞음",
+  "images": [],
+  "source": "manual/2026-12-17 (하루 2개·휴업 대비 스레드 자체 예약)",
+  "note": "2026-12-17 Threads 앱 자체 예약으로 걸어 둠(API 차단). 고치려면 Threads 임시 저장본 > 예약에서 직접 수정"
+}

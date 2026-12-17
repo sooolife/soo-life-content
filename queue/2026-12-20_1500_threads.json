@@ -1,0 +1,9 @@
+{
+  "channel": "threads",
+  "publish_at": "2026-12-20T15:00",
+  "status": "scheduled",
+  "text": "일요일 낮잠 30분만 자야지 하면\n일어났을 때 밖이 깜깜함\n그리고 밤에 잠이 안 옴\n\n매주 반복 ㅋㅋ",
+  "images": [],
+  "source": "manual/2026-12-17 (하루 2개·휴업 대비 스레드 자체 예약)",
+  "note": "2026-12-17 Threads 앱 자체 예약으로 걸어 둠(API 차단). 고치려면 Threads 임시 저장본 > 예약에서 직접 수정"
+}

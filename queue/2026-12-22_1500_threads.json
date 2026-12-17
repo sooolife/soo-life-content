@@ -1,0 +1,9 @@
+{
+  "channel": "threads",
+  "publish_at": "2026-12-22T15:00",
+  "status": "scheduled",
+  "text": "겨울에 이불 개는 사람\n진짜 존경함\n\n어차피 밤에 또 들어갈 건데",
+  "images": [],
+  "source": "manual/2026-12-17 (하루 2개·휴업 대비 스레드 자체 예약)",
+  "note": "2026-12-17 Threads 앱 자체 예약으로 걸어 둠(API 차단). 고치려면 Threads 임시 저장본 > 예약에서 직접 수정"
+}

@@ -1,0 +1,9 @@
+{
+  "channel": "threads",
+  "publish_at": "2026-12-30T09:00",
+  "status": "scheduled",
+  "text": "올해 제일 잘 산 거 생각해 보면\n결국 매일 쓰는 거더라\n\n베개 이불 잠옷",
+  "images": [],
+  "source": "manual/2026-12-17 (하루 2개·휴업 대비 스레드 자체 예약)",
+  "note": "2026-12-17 Threads 앱 자체 예약으로 걸어 둠(API 차단). 고치려면 Threads 임시 저장본 > 예약에서 직접 수정"
+}
