@@ -1,8 +1,9 @@
 {
   "channel": "threads",
   "publish_at": "2026-12-17T09:00",
-  "status": "pending",
+  "status": "published",
   "text": "자다가 추워서 깼는데 이불 더 꺼내기는 귀찮은 밤 있잖아.\n\n요즘 몇 겹 덮고 자?\n1) 이불 하나로 충분\n2) 이불 + 담요 한 장\n3) 이불 두 개 겹침\n4) 전기요가 다 함",
   "images": [],
-  "source": "sns-manual/2026-12-17_스레드"
+  "source": "sns-manual/2026-12-17_스레드",
+  "note": "API 차단 → 2026-12-17 09:3x 브라우저로 직접 게시"
 }
