@@ -251,6 +251,42 @@
           "file": "instagram"
         }
       ]
+    },
+    {
+      "file": "assets/photos/maltese-teddy-blanket.jpg",
+      "owner_photo": false,
+      "source": "https://unsplash.com/photos/yCn8NXeJ_os",
+      "license": "Unsplash License (무료·상업 사용 가능)",
+      "tags": [
+        "반려동물",
+        "강아지",
+        "말티즈",
+        "이불",
+        "침대",
+        "겨울",
+        "pet",
+        "dog"
+      ],
+      "note": "사장님이 고름 2026-12-17, 12/22 스레드용. 우리 집 강아지라고 쓰지 않음",
+      "used": []
+    },
+    {
+      "file": "assets/photos/cheese-cat-duvet.jpg",
+      "owner_photo": false,
+      "source": "https://www.pexels.com/photo/20006888/",
+      "license": "Pexels License (무료·상업 사용 가능)",
+      "tags": [
+        "반려동물",
+        "고양이",
+        "치즈냥",
+        "코숏",
+        "이불",
+        "겨울",
+        "pet",
+        "cat"
+      ],
+      "note": "2026-12-17 12/31 스레드용. 우리 고양이라고 쓰지 않음",
+      "used": []
     }
   ],
   "_수라이프사진_규칙": "owner_photo:true 는 수라이프 인스타(2020~2021)에 올렸던 실제 제품 사진(사용자 허락 2026-12-07). 사진만 보고 원단(80수 등)·옵션을 단정하지 말고 brand-facts.md 사실만 쓴다. 꽃무늬 이불·수술 달린 담요·피크닉매트는 판매 종료라 쓰지 않는다.",
