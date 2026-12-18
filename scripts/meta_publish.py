@@ -95,6 +95,19 @@ def post_threads(item):
     return pub["id"]
 
 
+def reply_threads(post_id, text):
+    """방금 올린 스레드 글에 첫 댓글(답글)을 단다. threads_manage_replies 권한 필요."""
+    uid, token = "me", os.environ["THREADS_TOKEN"]
+    if len(text) > 500:
+        raise RuntimeError(f"첫 댓글이 500자를 넘습니다 ({len(text)}자)")
+    c = call("POST", f"{TH_API}/{uid}/threads",
+             {"media_type": "TEXT", "text": text, "reply_to_id": post_id, "access_token": token})
+    time.sleep(30)
+    pub = call("POST", f"{TH_API}/{uid}/threads_publish",
+               {"creation_id": c["id"], "access_token": token})
+    return pub["id"]
+
+
 def main():
     ready = {"instagram": bool(os.environ.get("IG_TOKEN")),
              "threads": bool(os.environ.get("THREADS_TOKEN"))}
@@ -128,6 +141,8 @@ def main():
         print(f"[게시] {path.name} ({item['channel']})")
         if DRY_RUN:
             print(item["text"][:80].replace("\n", " "), "…", item.get("images", []))
+            if item.get("first_comment"):
+                print("  첫 댓글:", item["first_comment"][:80])
             continue
         try:
             post_id = post_instagram(item) if item["channel"] == "instagram" else post_threads(item)
@@ -138,6 +153,15 @@ def main():
             item.update(status="error", error=str(e)[:500])
             failed += 1
             print(f"  실패: {e}", file=sys.stderr)
+        if (item.get("status") == "published" and item["channel"] == "threads"
+                and item.get("first_comment") and not item.get("first_comment_id")):
+            # 본문은 이미 올라갔으므로 댓글이 실패해도 글 상태는 그대로 둔다
+            try:
+                item["first_comment_id"] = reply_threads(item["post_id"], item["first_comment"])
+                print("  첫 댓글 달림")
+            except Exception as e:
+                item["first_comment_error"] = str(e)[:500]
+                print(f"  첫 댓글 실패: {e}", file=sys.stderr)
         path.write_text(json.dumps(item, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"완료: 게시 {done}건, 실패 {failed}건")
     return 1 if failed else 0
