@@ -1,0 +1,59 @@
+# insta-study 가 본 인스타 게시물
+
+같은 글을 다시 보지 않도록 기록. 형식: `게시물ID | 계정 | 본 날짜 회차 | 기준 충족(○/×)`
+(예전 공부에서 본 글은 benchmark/seen.md 에도 있음 — 둘 다 확인)
+
+DhCuSvEsHYW | milky__home | 2026-12-18 am | ○
+DhAsfqrsK1D | milky__home | 2026-12-18 am | ○
+Dg93lvmP_0v | milky__home | 2026-12-18 am | ○
+Dgrn9KfGDxP | _lalah0me | 2026-12-18 am | ○
+Dglw0asmUp1 | _lalah0me | 2026-12-18 am | ○
+DhBuTGFo9Sv | avon.home___ | 2026-12-18 am | ×
+Dg9QiQpo-FL | avon.home___ | 2026-12-18 am | ×
+DhDN9SiuDJ1 | du_ri_nee | 2026-12-18 am | ○
+DhC8-tfGSst | du_ri_nee | 2026-12-18 am | ×
+DhCqE_3mVYI | du_ri_nee | 2026-12-18 am | ×
+DhCgpPRmaZx | du_ri_nee | 2026-12-18 am | ×
+Dg7x3E2lO_U | cozy.home.kr | 2026-12-18 am | ○
+DhAO2T3mMBi | lumi_home_ | 2026-12-18 am | ×
+Dg9ny5lH-Gs | _oo_home | 2026-12-18 am | ×
+DguByKfRVcd | salim_factory | 2026-12-18 am | ○
+Dg_Gwf6Fj4o | 8.5salim_trainees | 2026-12-18 am | ×
+Dg6N-LHEyqk | eezypeezy__ | 2026-12-18 am | ○
+DhAtFMHkkS1 | anchovy.archives | 2026-12-18 am | ○
+DhkzJ51oDRJ | rullu_ralla_rullu_ralla | 2026-12-18 am | ○
+DgPTc7Ok1Aq | hauzpov | 2026-12-18 am | ×
+Dg6z6KRgfrF | bamtol_lemon | 2026-12-18 am | ○
+Dg9utxQn50i | ppong_home | 2026-12-18 am | ○
+DgXFG0lz9m0 | duhouse__ | 2026-12-18 am | ○
+Dg9y0NjGm26 | naring____ | 2026-12-18 am | ○
+DgcFfngGC9V | bamby.home | 2026-12-18 am | ○
+DhCObRRSaN_ | nubore__official | 2026-12-18 am | ×
+DhDP4ZyS8vC | anchovy.archives | 2026-12-18 am | ○
+DgpaMcnR97P | dandan_house_ | 2026-12-18 am | ○
+DgwOe95k0nM | jinsol_house | 2026-12-18 am | ○
+Dgwr_6nERva | neulhouse | 2026-12-18 am | ○
+DhA35UfhrVP | arera__official | 2026-12-18 am | ×
+Dg7RKzfk069 | milkko_zip | 2026-12-18 am | ○
+DgzFyr5I6hL | ooni_home | 2026-12-18 am | ○
+DgznUchkyus | 0__suni | 2026-12-18 am | ○
+Dge5fyfn6N7 | _sleeper_official | 2026-12-18 am | ×
+DgpBs85v5N4 | collabospace | 2026-12-18 am | ○
+DgZhFlxGJVx | ijuyeon157 | 2026-12-18 am | ○
+DguMEiqIxVc | ondo.home | 2026-12-18 am | ○
+Dg84-rFS8Fm | muhan_.shop | 2026-12-18 am | ×
+Dg69fEon-g3 | ori._.home_ | 2026-12-18 am | ×
+DhAVy4SPugm | daily.s__ | 2026-12-18 am | ×
+DhAnEjwo8pw | igotshe.mag | 2026-12-18 am | ×
+DhD608Ryx1e | neulhouse | 2026-12-18 am | ×
+Dg7LCwgyuLH | 0_ho_ouse | 2026-12-18 am | ○
+DhCKiv9jxzf | 29cm.official | 2026-12-18 am | ○
+DguNqFsmPP0 | cozymag_ | 2026-12-18 am | ×
+Dg9DM5rk1ic | parfait.mag | 2026-12-18 am | ×
+DhAO6FZk-Tm | todayhouse | 2026-12-18 am | ×
+Dg4uQTzkhRa | heden___home | 2026-12-18 am | ○
+DhARc5EsBHw | eppu_mom | 2026-12-18 am | ×
+DhAf3qZICpD | tomorrow.zips | 2026-12-18 am | ×
+Dg_l0CPSA8N | ofongii | 2026-12-18 am | ○
+DhAi8OGMFcl | teddy.bairy | 2026-12-18 am | ×
+DgXJmkGAjNU | nongzit | 2026-12-18 am | ○
