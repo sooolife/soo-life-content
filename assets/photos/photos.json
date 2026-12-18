@@ -287,6 +287,23 @@
       ],
       "note": "2026-12-17 12/31 스레드용. 우리 고양이라고 쓰지 않음",
       "used": []
+    },
+    {
+      "file": "assets/photos/white-dog-on-bed.jpg",
+      "scene": "흰 침구 위에 엎드린 하얀 곱슬 털 강아지",
+      "tags": [
+        "반려동물",
+        "강아지",
+        "하얀강아지",
+        "침대",
+        "이불",
+        "pet"
+      ],
+      "license": "Unsplash License (상업 사용 가능)",
+      "creator": "Unsplash",
+      "source": "https://unsplash.com/photos/23b8b87900cc (images.unsplash.com/photo-1700684072190-23b8b87900cc)",
+      "owner_photo": false,
+      "note": "무료 사진 — 우리 강아지라고 쓰지 않음. 사장님 요청 '하얗고 귀여운 강아지'(2026-12-18)"
     }
   ],
   "_수라이프사진_규칙": "owner_photo:true 는 수라이프 인스타(2020~2021)에 올렸던 실제 제품 사진(사용자 허락 2026-12-07). 사진만 보고 원단(80수 등)·옵션을 단정하지 말고 brand-facts.md 사실만 쓴다. 꽃무늬 이불·수술 달린 담요·피크닉매트는 판매 종료라 쓰지 않는다.",
