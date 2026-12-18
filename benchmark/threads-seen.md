@@ -118,3 +118,56 @@
 - https://www.threads.com/@jxx2.9.2/post/Dg2d1JcEnEy (뺌)
 - https://www.threads.com/@rust.rabbit/post/DdV0C-tgDMC (뺌)
 - https://www.threads.com/@nini_nana999/post/Dg4pisHEkv7 (뺌)
+
+## 2026-12-18 오전
+- https://www.threads.com/@dandanzzi1/post/DfmmcPXCXVj
+- https://www.threads.com/@so____ya95/post/Dgw81BBB8-p
+- https://www.threads.com/@so____ya95/post/DhDCnrYmObB
+- https://www.threads.com/@lee91_23/post/DhCcyYmIH5S
+- https://www.threads.com/@nail.binn/post/DhC4Vrnk3P_
+- https://www.threads.com/@147_universe/post/DhCgYXMGF1p
+- https://www.threads.com/@gae.dae.gi/post/DY7K_jMk1e-
+- https://www.threads.com/@ddongssayo/post/C-_gPQGzQ1l
+- https://www.threads.com/@meatspot.kr/post/DRuO7EREj-M
+- https://www.threads.com/@maeumzip/post/DJNpxLLze4Y
+- https://www.threads.com/@yun_ja_dong/post/DfQaPGXkyfj
+- https://www.threads.com/@min_lll_min/post/DhC4NRCBECe
+- https://www.threads.com/@bebeseoa25/post/DarEzf_k6Vd
+- https://www.threads.com/@jipzipgo/post/DbLIvbXj7V0
+- https://www.threads.com/@rudy0313/post/DQLINAFgQXK
+- https://www.threads.com/@senggi0709/post/C9TIaoGyYqI
+- https://www.threads.com/@jaekyung89_/post/C9PYs0KpYYH
+- https://www.threads.com/@heeeeycat/post/DeOCxoHE4fS
+- https://www.threads.com/@yunshine.kr/post/DItSqWUzh_R
+- https://www.threads.com/@tongmom1111/post/Db9NmCEk4T-
+- https://www.threads.com/@notsingyu/post/De9GaOCDxH4
+- https://www.threads.com/@xmen_juno/post/DK-7Nw8THBq
+- https://www.threads.com/@lovelyhj_jo/post/Df_sbU3mjKh
+- https://www.threads.com/@heeyha99/post/Dg8fgk_Eptg
+- https://www.threads.com/@jilang_mom/post/Dg8yAjKEixO
+- https://www.threads.com/@booksgo_unni/post/Dg6IBKektUx
+- https://www.threads.com/@rulruru7/post/DhDJXYdE3cq
+- https://www.threads.com/@jjiwoo.mom/post/DQbey5igXoZ
+- https://www.threads.com/@kim.kkangkki/post/DhEhLtwEylo
+- https://www.threads.com/@kwonvely515/post/DhCbR4Gkv5C
+- https://www.threads.com/@wonnam.zip/post/DhEcVM3k1hD
+- https://www.threads.com/@by.jini_beauty/post/DhEXbgXkilx
+- https://www.threads.com/@hangyeol_photo/post/DUadVYBiSHR
+- https://www.threads.com/@speedna/post/DhEXCLrkaQ6
+- https://www.threads.com/@chanypop79/post/DfTZr3ej0NJ
+- https://www.threads.com/@lo.28508_/post/DhCxkJiI31l
+- https://www.threads.com/@maltese_hamong/post/DPRBjtnkzVu
+- https://www.threads.com/@tutunte/post/DgsLFI6EpZE
+- https://www.threads.com/@daegilappa/post/DgevPZiEpZR
+- https://www.threads.com/@izi_daisy/post/DhCLH-eAjk4
+- https://www.threads.com/@bfsummer_/post/DhETzVniKxR
+- https://www.threads.com/@salt.bene.love/post/DhEbfU-tTx2
+- https://www.threads.com/@kuu_um71/post/DhCBYeaE8Ax
+- https://www.threads.com/@jahwi.3nyeon/post/Dgqw9UDEfoN
+- https://www.threads.com/@duck.2769916/post/Dgysw2qEuKh
+- https://www.threads.com/@sunraeyoung/post/DhDXmaMkwqc
+- https://www.threads.com/@laniya___0109/post/DhDlWTmE80_
+- https://www.threads.com/@zero_vo.ov/post/DhDHMgwkpLO
+- https://www.threads.com/@jclee_zip/post/DhDQOQSE4ME
+- https://www.threads.com/@seungje28/post/DJoFDGzyXw9
+- https://www.threads.com/@marina489610/post/DgzeuDYE0-m
