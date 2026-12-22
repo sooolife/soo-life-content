@@ -1,11 +1,11 @@
 {
   "channel": "threads",
   "publish_at": "2027-01-02T15:00",
-  "status": "pending",
-  "text": "이불커버 만드는 사람인데\n진짜 궁금해서 물어봄\n\n다들 이불 살 때\n뭐 때문에 제일 망설여?",
+  "status": "scheduled_by_muse",
+  "text": "이불커버 만드는 사람인데\n진짜 궁금해서 물어봐\n\n다들 이불 살 때\n뭐 때문에 제일 망설여?",
   "images": [],
   "source": "manual/2026-12-17 (하루 2개·휴업 대비 스레드 자체 예약)",
   "old_text": "이불 속에 자리 딱 잡으면\n꼭 그때 불이 켜져 있음\n\n스위치는 저 끝에 있고;\n눈 감으면 꺼진 거나 마찬가지임",
-  "note": "threads-study 2026-12-18 am 반영 / threads-study 2026-12-22 am 반영 / 2026-12-22 작은 계정 공부 반영",
+  "note": "threads-study 2026-12-18 am 반영 / threads-study 2026-12-22 am 반영 / 2026-12-22 작은 계정 공부 반영 / 2026-12-22 수정님 승인 구어체 수정본, Muse 예약 게시로 대체. 자동 게시 대상 아님.",
   "topic": "이불 추천"
 }

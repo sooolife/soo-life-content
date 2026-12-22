@@ -1,11 +1,11 @@
 {
   "channel": "threads",
   "publish_at": "2027-01-02T09:00",
-  "status": "pending",
-  "text": "올해 들어 제일 잘된 일\n1월 2일이 토요일임\n\n내가 한 건 하나도 없음 ㅋㅋ",
+  "status": "scheduled_by_muse",
+  "text": "올해 들어 제일 잘된 일은\n1월 2일이 토요일이라는 거야\n\n내가 한 건 하나도 없어 ㅋㅋ",
   "images": [],
   "source": "manual/2026-12-17 (하루 2개·휴업 대비 스레드 자체 예약)",
   "old_text": "이불 속에서 새해 계획 다시 읽어 봄\n운동 매일\n일찍 일어나기\n책 한 달에 두 권\n\n검토 결과\n3월부터 하는 걸로 함 ㅋㅋ",
-  "note": "threads-study 2026-12-18 am 반영 / threads-study 2026-12-22 am 반영",
+  "note": "threads-study 2026-12-18 am 반영 / threads-study 2026-12-22 am 반영 / 2026-12-22 수정님 승인 구어체 수정본, Muse 예약 게시로 대체. 자동 게시 대상 아님.",
   "topic": "일상"
 }

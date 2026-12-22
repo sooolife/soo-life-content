@@ -1,14 +1,14 @@
 {
   "channel": "threads",
   "publish_at": "2026-12-31T09:00",
-  "status": "pending",
-  "text": "고양이 있는 집은\n새 이불 깔면 사람보다 먼저 누움\n비켜 달라 해도 못 들은 척함\n\n올해 마지막 날까지 자리 뺏김 ㅋㅋ",
+  "status": "scheduled_by_muse",
+  "text": "고양이 있는 집은\n새 이불 깔자마자 사람보다 먼저 누워\n비켜달라고 해도 못 들은 척해\n\n올해 마지막 날까지 자리 뺏겼어 ㅋㅋ",
   "images": [
     "https://raw.githubusercontent.com/sooolife/soo-life-content/main/assets/photos/cheese-cat-duvet.jpg"
   ],
   "source": "sns-manual/2026-12-31_스레드",
   "old_text": "내일 해돋이 보겠다고 알람 맞춰 놓으면\n딱 그 시간에 이불 속이 제일 따뜻함\n\n해는 매일 뜨잖아\n올해 마지막 결심은 푹 자는 걸로 함 ㅋㅋ",
-  "note": "threads-study 2026-12-17 am 반영 / threads-study 2026-12-22 am 반영",
+  "note": "threads-study 2026-12-17 am 반영 / threads-study 2026-12-22 am 반영 / 2026-12-22 수정님 승인 구어체 수정본, Muse 예약 게시로 대체. 자동 게시 대상 아님.",
   "local_image": "assets/photos/cheese-cat-duvet.jpg",
   "topic": "고양이"
 }
