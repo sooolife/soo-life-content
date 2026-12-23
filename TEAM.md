@@ -32,6 +32,7 @@
 |---|---|
 | `pending` | 아직 아무도 예약 안 함 (GitHub 자동 게시가 시각이 지나면 올리려고 시도함) |
 | `skipped` | 안 올리기로 함 |
+| `approved` | 사장님이 승인함. 글은 고치지 말고 클로드코드가 예약만 함 |
 | `scheduled` | 클로드코드가 예약함 |
 | `scheduled_by_muse` | 뮤즈가 예약함 |
 | `scheduled_by_codex` | 코덱스가 예약함 |
