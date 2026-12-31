@@ -135,7 +135,13 @@
       "creator": "수라이프",
       "source": "https://www.instagram.com/p/CHFcFrbl-kl/",
       "owner_photo": true,
-      "note": "세로 4:5"
+      "note": "세로 4:5",
+      "used": [
+        {
+          "date": "2027-01-01",
+          "file": "instagram"
+        }
+      ]
     },
     {
       "file": "assets/photos/soolife-taupe-duvet-cream-pillows.jpg",
